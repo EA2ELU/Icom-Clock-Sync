@@ -1,0 +1,47 @@
+﻿ICOM CLOCK SYNC 1.0.0
+FREE DISTRIBUTION TERMS OF USE
+
+Author and project maintainer: Gabriel García (EA2ELU)
+Copyright © 2026 Gabriel García (EA2ELU). All rights reserved.
+Contact: ea2elu@hotmail.com
+
+IMPORTANT: By selecting “I accept” and continuing with installation, the user confirms that they have read and accepted these terms.
+
+1. NATURE OF THE PROGRAM
+Icom Clock Sync is an independent and free application for synchronizing the date and time of certain radio equipment via CI-V. Version 1.0.0 has been tested with the Icom IC-7300 and Icom IC-9700. Compatibility with other models is not guaranteed.
+
+Icom and Icom IC-7300/IC-9700 are names and trademarks of their respective owners. Icom Clock Sync is not an official product of Icom Incorporated and is not affiliated with, sponsored, approved, or endorsed by that company. The equipment names are used solely to identify the models with which the software has been tested.
+
+2. FREE-OF-CHARGE PERMISSION TO USE
+The user is granted a free, personal, non-exclusive authorization to install and use this version of the program for personal and non-commercial amateur-radio purposes. No payment, subscription, mandatory registration, or donation is required to install or use the program from the official distribution channel.
+
+The free-of-charge nature of the program does not transfer ownership of the program, its source code, the project name, or any other intellectual or industrial property rights. The source code is not included in this public distribution.
+
+3. UNAUTHORIZED USE AND DISTRIBUTION
+Without the rights holder's prior express written authorization, the following are not permitted:
+- Selling the program or charging for its download, access, installation, use, or mandatory support.
+- Including, integrating, or distributing it as a component of a commercial or paid suite, product, or service.
+- Making download or use conditional on payment, a subscription, mandatory registration, a donation, interstitial advertising, or the purchase of another service.
+- Republishing, mirroring, or redistributing the installer on third-party websites, catalogs, or repositories, especially where registration is required, advertising or affiliate links are inserted, or revenue or data are obtained in exchange for access.
+- Modifying, adapting, translating, decompiling, reverse engineering, or creating derivative versions of the program, except to the extent that mandatory applicable law grants a right that cannot be excluded by these terms.
+- Removing, hiding, or altering authorship, copyright, version, independence, or terms-of-use notices.
+- Presenting a modified copy or a third-party product as an official version of Icom Clock Sync or as a product endorsed by EA2ELU or Icom Incorporated.
+
+Users may share the link to the official download channel with other radio amateurs. Official free distribution will take place only through the channel designated by the rights holder.
+
+4. AUTHORSHIP AND IDENTIFICATION
+The project identification must be retained: “Developed by Gabriel García (EA2ELU)” and “Copyright © 2026 Gabriel García (EA2ELU)”. The name and callsign identify the creator and project maintainer. No permission is granted to use these details, the logo, or the visual identity in a way that suggests an official version, sponsorship, or authorization that does not exist.
+
+5. PRIVACY AND OPERATION
+The application runs locally and does not require an Internet connection for normal operation. It stores settings in the user's profile and activity logs on the computer. This version does not include advertising or telemetry features. The user can view and delete this data using the locations described in the manual.
+
+6. TESTING AND LIABILITY
+The program is provided “as is”, without a promise of uninterrupted operation across all combinations of equipment, drivers, USB ports, Windows versions, or applications that use CI-V. After synchronization, the user should check that the date and time displayed by the radio are correct.
+
+Nothing in these terms is intended to exclude rights or liabilities that cannot be excluded under applicable law.
+
+7. UPDATES AND CONTACT
+Official updates, if released, will be offered free of charge through the channel designated by the rights holder. No particular update frequency or ongoing technical support is promised. To report issues or request authorization: ea2elu@hotmail.com.
+
+---
+End of the Icom Clock Sync 1.0.0 terms of use.

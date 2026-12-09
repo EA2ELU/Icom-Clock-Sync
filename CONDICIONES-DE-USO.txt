@@ -1,0 +1,47 @@
+﻿ICOM CLOCK SYNC 1.0.0
+CONDICIONES DE USO DE LA DISTRIBUCIÓN GRATUITA
+
+Autor y responsable del proyecto: Gabriel García (EA2ELU)
+Copyright © 2026 Gabriel García (EA2ELU). Reservados todos los derechos.
+Contacto: ea2elu@hotmail.com
+
+IMPORTANTE: Al seleccionar «Acepto» y continuar con la instalación, el usuario declara que ha leído y acepta estas condiciones. 
+
+1. NATURALEZA DEL PROGRAMA
+Icom Clock Sync es una aplicación independiente y gratuita para sincronizar la fecha y la hora de determinados equipos de radio mediante CI-V. Esta versión 1.0.0 ha sido comprobada con Icom IC-7300 e Icom IC-9700. No se garantiza compatibilidad con otros modelos.
+
+Icom e Icom IC-7300/IC-9700 son denominaciones y marcas de sus respectivos titulares. Icom Clock Sync no es un producto oficial de Icom Incorporated, ni está afiliado, patrocinado, aprobado ni respaldado por dicha empresa. Los nombres de los equipos se utilizan únicamente para identificar los modelos con los que se ha comprobado el funcionamiento.
+
+2. AUTORIZACIÓN DE USO GRATUITO
+Se concede al usuario una autorización gratuita, personal y no exclusiva para instalar y utilizar esta versión del programa con fines particulares y de radioafición no comerciales. No se exige pago, suscripción, registro obligatorio ni donación para instalar o utilizar el programa desde el canal oficial de distribución.
+
+La gratuidad del programa no implica la cesión de la titularidad, del código fuente, de la marca del proyecto ni de otros derechos de propiedad intelectual o industrial. El código fuente no forma parte de esta distribución pública.
+
+3. USOS Y DISTRIBUCIÓN NO AUTORIZADOS
+Sin autorización previa y expresa por escrito del titular, no se permite:
+- Vender el programa, cobrar por su descarga, acceso, instalación, uso o soporte obligatorio.
+- Incluirlo, integrarlo o distribuirlo como componente de una suite, producto o servicio comercial o de pago.
+- Condicionar su descarga o utilización a un pago, suscripción, registro obligatorio, donación, publicidad interpuesta o contratación de otro servicio.
+- Republicar, alojar como copia espejo o redistribuir el instalador en páginas, catálogos o repositorios de terceros, especialmente cuando se exija registro, se inserte publicidad, se utilicen enlaces de afiliación o se obtengan ingresos o datos a cambio del acceso.
+- Modificar, adaptar, traducir, descompilar, realizar ingeniería inversa o crear versiones derivadas del programa, salvo en la medida en que una norma imperativa aplicable reconozca un derecho que no pueda excluirse mediante estas condiciones.
+- Eliminar, ocultar o alterar los avisos de autoría, copyright, versión, independencia o las condiciones de uso.
+- Presentar una copia modificada o un producto de terceros como versión oficial de Icom Clock Sync o como producto respaldado por EA2ELU o por Icom Incorporated.
+
+Se permite compartir con otros radioaficionados el enlace al canal oficial de descarga. La distribución oficial y gratuita se realizará desde el canal que indique el titular.
+
+4. AUTORÍA E IDENTIFICACIÓN
+Debe conservarse la identificación del proyecto: «Desarrollado por Gabriel García (EA2ELU)» y «Copyright © 2026 Gabriel García (EA2ELU)». El nombre y el indicativo identifican al creador y responsable del proyecto. No se concede autorización para utilizar esos datos, el logotipo o la identidad visual de forma que sugiera una versión oficial, patrocinio o autorización que no exista.
+
+5. PRIVACIDAD Y FUNCIONAMIENTO
+La aplicación funciona localmente y no necesita conexión a Internet para su funcionamiento normal. Guarda la configuración en el perfil del usuario y los registros de actividad en el equipo. No incorpora funciones de publicidad ni de telemetría en esta versión. El usuario puede consultar y eliminar esos datos desde las ubicaciones indicadas en el manual.
+
+6. COMPROBACIÓN Y RESPONSABILIDAD
+El programa se proporciona «tal cual» y sin promesa de funcionamiento ininterrumpido en todas las combinaciones de equipos, controladores, puertos USB, versiones de Windows o programas que utilicen CI-V. Tras una sincronización, el usuario debe comprobar que la fecha y la hora mostradas por su radio son correctas.
+
+Nada de lo indicado pretende excluir derechos o responsabilidades que no puedan excluirse conforme a la legislación aplicable.
+
+7. ACTUALIZACIONES Y CONTACTO
+Las actualizaciones oficiales, si se publican, se ofrecerán gratuitamente desde el canal indicado por el titular. No se promete una frecuencia concreta de actualización ni soporte técnico permanente. Para comunicar incidencias o solicitar autorización: ea2elu@hotmail.com.
+
+---
+Fin de las condiciones de uso de Icom Clock Sync 1.0.0.
